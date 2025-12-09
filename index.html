@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Herramienta educativa interactiva para conversiones del Sistema Métrico Legal Argentino (SIMELA)">
+    <meta name="author" content="Juan Lucas Damus Jambrina">
+    <title>Conversor SIMELA - Sistema Métrico Legal Argentino</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- CABECERA CON DATOS INSTITUCIONALES -->
+    <header class="header">
+        <div class="header__container">
+            <div class="header__logo-section">
+                <img src="assets/logo-placeholder.svg" alt="Logo Instituto Superior Santa María" class="header__logo">
+            </div>
+            <div class="header__content">
+                <h1 class="header__title">Conversor SIMELA</h1>
+                <p class="header__subtitle">Sistema Métrico Legal Argentino</p>
+                <p class="header__description">Herramienta educativa para conversiones métricas</p>
+            </div>
+        </div>
+        <div class="header__info">
+            <p><strong>Autor:</strong> Juan Lucas Damus Jambrina</p>
+            <p><strong>Materia:</strong> Taller de Programación 1</p>
+            <p><strong>Institución:</strong> Instituto Superior Santa María - 4to año Robótica</p>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <!-- SECCIÓN INFORMATIVA SIMELA -->
+        <section class="info-section" id="info-simela">
+            <div class="container">
+                <h2 class="section-title">Información sobre el SIMELA</h2>
+                
+                <article class="info-content">
+                    <p>
+                        El Sistema Métrico Legal Argentino (SIMELA) es el conjunto de unidades de medida adoptado por la República Argentina mediante la Ley 19.511 de 1975 y regulado por el Instituto Nacional de Tecnología Industrial (INTI). Este sistema se basa en el Sistema Internacional de Unidades (SI) y establece las unidades de medida obligatorias para uso oficial en el país.
+                    </p>
+                    <p>
+                        Argentina reconoce siete unidades base del SI: el metro para longitud, el kilogramo para masa, el segundo para tiempo, el ampere para corriente eléctrica, el kelvin para temperatura termodinámica, el mol para cantidad de sustancia y la candela para intensidad luminosa. Todas las demás unidades se derivan de estas bases.
+                    </p>
+                    <p>
+                        El SIMELA establece reglas precisas para la escritura correcta de símbolos y unidades: no se debe agregar punto final a los símbolos, no se pluraliza el símbolo de la unidad, se utiliza coma decimal (siguiendo norma DIN 66029) y existe una ortografía específica para cada unidad. Esta herramienta educativa te ayuda a comprender y practicar estas conversiones.
+                    </p>
+                </article>
+
+                <!-- Tabla de unidades base -->
+                <div class="table-container">
+                    <h3>7 Unidades Base del SI (adoptadas por Argentina)</h3>
+                    <table class="info-table">
+                        <thead>
+                            <tr>
+                                <th>Magnitud</th>
+                                <th>Unidad Base</th>
+                                <th>Símbolo</th>
+                                <th>Definición</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Longitud</td>
+                                <td>Metro</td>
+                                <td>m</td>
+                                <td>Distancia recorrida por la luz en el vacío en 1/299.792.458 segundos</td>
+                            </tr>
+                            <tr>
+                                <td>Masa</td>
+                                <td>Kilogramo</td>
+                                <td>kg</td>
+                                <td>Masa del prototipo internacional del kilogramo</td>
+                            </tr>
+                            <tr>
+                                <td>Tiempo</td>
+                                <td>Segundo</td>
+                                <td>s</td>
+                                <td>Duración de 9.192.631.770 períodos de la radiación del Cs-133</td>
+                            </tr>
+                            <tr>
+                                <td>Corriente Eléctrica</td>
+                                <td>Ampere</td>
+                                <td>A</td>
+                                <td>Corriente que produce una fuerza de 2×10⁻⁷ N por metro entre dos conductores</td>
+                            </tr>
+                            <tr>
+                                <td>Temperatura</td>
+                                <td>Kelvin</td>
+                                <td>K</td>
+                                <td>1/273,16 de la temperatura termodinámica del punto triple del agua</td>
+                            </tr>
+                            <tr>
+                                <td>Cantidad de Sustancia</td>
+                                <td>Mol</td>
+                                <td>mol</td>
+                                <td>Cantidad de átomos de carbono-12 en 12 gramos de C-12</td>
+                            </tr>
+                            <tr>
+                                <td>Intensidad Luminosa</td>
+                                <td>Candela</td>
+                                <td>cd</td>
+                                <td>Intensidad luminosa de una fuente en una dirección específica</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Unidades derivadas comunes -->
+                <div class="derived-units">
+                    <h3>Unidades Derivadas Comunes Permitidas</h3>
+                    <div class="units-grid">
+                        <div class="unit-card">
+                            <h4>Volumen</h4>
+                            <ul>
+                                <li>Litro (L) = 1 dm³</li>
+                                <li>Mililitro (mL) = 1 cm³</li>
+                            </ul>
+                        </div>
+                        <div class="unit-card">
+                            <h4>Área</h4>
+                            <ul>
+                                <li>Hectárea (ha) = 10.000 m²</li>
+                                <li>Área (a) = 100 m²</li>
+                            </ul>
+                        </div>
+                        <div class="unit-card">
+                            <h4>Presión</h4>
+                            <ul>
+                                <li>Pascal (Pa)</li>
+                                <li>Bar (bar) = 100.000 Pa</li>
+                            </ul>
+                        </div>
+                        <div class="unit-card">
+                            <h4>Energía</h4>
+                            <ul>
+                                <li>Joule (J)</li>
+                                <li>Kilovatio-hora (kWh)</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Reglas de escritura -->
+                <div class="writing-rules">
+                    <h3>Reglas de Escritura Correcta (SIMELA)</h3>
+                    <ul class="rules-list">
+                        <li><strong>Sin punto final:</strong> Se escribe "5 m", no "5 m."</li>
+                        <li><strong>Sin plural:</strong> Se escribe "5 m", no "5 ms"</li>
+                        <li><strong>Coma decimal:</strong> Se escribe "3,14", no "3.14"</li>
+                        <li><strong>Espacio entre número y símbolo:</strong> Se escribe "5 kg", no "5kg"</li>
+                        <li><strong>Símbolos en minúscula:</strong> Excepto cuando se derivan de nombres propios (K, A, Pa)</li>
+                        <li><strong>Orden SI:</strong> Magnitud - Número - Unidad (ej: longitud = 5 m)</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONVERSOR INTERACTIVO -->
+        <section class="converter-section" id="converter">
+            <div class="container">
+                <h2 class="section-title">Conversor Interactivo</h2>
+                
+                <div class="converter-container">
+                    <!-- Selector de categoría -->
+                    <div class="form-group">
+                        <label for="category-select" class="form-label">Categoría de conversión:</label>
+                        <select id="category-select" class="form-select">
+                            <option value="">Selecciona una categoría</option>
+                            <option value="length">Longitud</option>
+                            <option value="mass">Masa</option>
+                            <option value="temperature">Temperatura</option>
+                            <option value="area">Superficie</option>
+                            <option value="volume">Volumen</option>
+                        </select>
+                    </div>
+
+                    <!-- Entrada numérica -->
+                    <div class="form-group">
+                        <label for="input-value" class="form-label">Valor a convertir:</label>
+                        <input 
+                            type="text" 
+                            id="input-value" 
+                            class="form-input" 
+                            placeholder="Ej: 5,5"
+                            aria-label="Valor numérico a convertir"
+                        >
+                        <small class="form-help">Usa coma (,) como separador decimal</small>
+                    </div>
+
+                    <!-- Unidad origen -->
+                    <div class="form-group">
+                        <label for="from-unit" class="form-label">De:</label>
+                        <select id="from-unit" class="form-select" disabled>
+                            <option value="">Selecciona unidad origen</option>
+                        </select>
+                    </div>
+
+                    <!-- Unidad destino -->
+                    <div class="form-group">
+                        <label for="to-unit" class="form-label">A:</label>
+                        <select id="to-unit" class="form-select" disabled>
+                            <option value="">Selecciona unidad destino</option>
+                        </select>
+                    </div>
+
+                    <!-- Botones de acción -->
+                    <div class="button-group">
+                        <button id="convert-btn" class="btn btn-primary" disabled>Convertir</button>
+                        <button id="clear-btn" class="btn btn-secondary">Limpiar</button>
+                    </div>
+
+                    <!-- Área de resultado -->
+                    <div id="result-area" class="result-area hidden">
+                        <div class="result-box">
+                            <h3>Resultado de la Conversión</h3>
+                            <p class="result-value" id="result-value"></p>
+                            <p class="result-formula" id="result-formula"></p>
+                            <p class="result-note" id="result-note"></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- HISTORIAL DE CONVERSIONES -->
+        <section class="history-section" id="history">
+            <div class="container">
+                <h2 class="section-title">Historial de Conversiones</h2>
+                
+                <div class="history-container">
+                    <ul id="history-list" class="history-list">
+                        <li class="history-empty">No hay conversiones realizadas aún</li>
+                    </ul>
+                    <button id="clear-history-btn" class="btn btn-secondary">Limpiar Historial</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- EJERCICIOS PRÁCTICOS -->
+        <section class="exercises-section" id="exercises">
+            <div class="container">
+                <h2 class="section-title">Ejercicios Prácticos</h2>
+                
+                <div class="exercises-container">
+                    <div id="exercises-list" class="exercises-list">
+                        <!-- Los ejercicios se generarán dinámicamente con JavaScript -->
+                    </div>
+                    <button id="new-exercises-btn" class="btn btn-primary">Generar Nuevos Ejercicios</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="footer">
+        <div class="container">
+            <p class="footer__text">
+                Basado en la Ley 19.511/1994 del Sistema Métrico Legal Argentino (SIMELA) 
+                regulado por el <a href="#" class="footer__link">Instituto Nacional de Tecnología Industrial (INTI)</a>
+            </p>
+            <p class="footer__year">© <span id="current-year"></span> Instituto Superior Santa María - 4to año Robótica</p>
+        </div>
+    </footer>
+
+    <script src="js/converter-data.js"></script>
+    <script src="js/ui-manager.js"></script>
+    <script src="js/converter-logic.js"></script>
+    <script src="js/storage-manager.js"></script>
+    <script src="js/exercises.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

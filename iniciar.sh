@@ -1,0 +1,22 @@
+#!/usr/bin/env bash
+# Script para iniciar el servidor local (opcional)
+
+echo "🚀 Iniciando SIMELA Conversor..."
+echo ""
+echo "Opción 1: Python 3"
+echo "  python -m http.server 8000"
+echo ""
+echo "Opción 2: Python 2"
+echo "  python -m SimpleHTTPServer 8000"
+echo ""
+echo "Opción 3: Node.js (http-server)"
+echo "  npm install -g http-server"
+echo "  http-server -p 8000"
+echo ""
+echo "Opción 4: PHP"
+echo "  php -S localhost:8000"
+echo ""
+echo "Luego abre en tu navegador:"
+echo "  http://localhost:8000"
+echo ""
+echo "O simplemente abre index.html en el navegador"

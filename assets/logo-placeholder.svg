@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- Fondo -->
+  <rect width="200" height="200" fill="#1e3a8a"/>
+  
+  <!-- Círculo decorativo externo -->
+  <circle cx="100" cy="100" r="95" fill="none" stroke="#3b82f6" stroke-width="2" opacity="0.3"/>
+  
+  <!-- Símbolo de metro -->
+  <g transform="translate(100, 100)">
+    <!-- Regla horizontal -->
+    <rect x="-60" y="-8" width="120" height="16" fill="#3b82f6" rx="3"/>
+    
+    <!-- Marcas de medida -->
+    <g stroke="#ffffff" stroke-width="2">
+      <line x1="-60" y1="-15" x2="-60" y2="-22"/>
+      <line x1="-40" y1="-15" x2="-40" y2="-20"/>
+      <line x1="-20" y1="-15" x2="-20" y2="-20"/>
+      <line x1="0" y1="-15" x2="0" y2="-22"/>
+      <line x1="20" y1="-15" x2="20" y2="-20"/>
+      <line x1="40" y1="-15" x2="40" y2="-20"/>
+      <line x1="60" y1="-15" x2="60" y2="-22"/>
+    </g>
+    
+    <!-- Números de escala -->
+    <text x="-60" y="-30" font-size="12" fill="#ffffff" text-anchor="middle">0</text>
+    <text x="60" y="-30" font-size="12" fill="#ffffff" text-anchor="middle">100</text>
+    
+    <!-- Letra M (Metro) -->
+    <g fill="#10b981" transform="translate(0, 25)">
+      <path d="M -20 0 L -20 25 M -20 0 L 0 18 L 20 0 L 20 25" fill="none" stroke="#10b981" stroke-width="2.5"/>
+    </g>
+  </g>
+  
+  <!-- Elementos decorativos -->
+  <g fill="#059669" opacity="0.2">
+    <circle cx="30" cy="30" r="8"/>
+    <circle cx="170" cy="30" r="8"/>
+    <circle cx="30" cy="170" r="8"/>
+    <circle cx="170" cy="170" r="8"/>
+  </g>
+  
+  <!-- Borde decorativo -->
+  <circle cx="100" cy="100" r="98" fill="none" stroke="#3b82f6" stroke-width="1" opacity="0.5"/>
+</svg>
